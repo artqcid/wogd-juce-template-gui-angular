@@ -1,0 +1,53 @@
+<div class="container">
+  <h1>WOGD JUCE Plugin - Angular GUI</h1>
+  <p>WebView2 Integration Ready</p>
+  
+  <div class="status">
+    <p>Status: {{ isConnected ? 'Connected to Plugin' : 'Development Mode' }}</p>
+  </div>
+
+  <div class="info">
+    <h2>Plugin Communication</h2>
+    <p>This Angular app can communicate with the JUCE plugin via WebView2.</p>
+    <button (click)="testConnection()">Test Connection</button>
+  </div>
+</div>
+
+<style>
+  .container {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+  }
+
+  h1 {
+    color: #42b983;
+  }
+
+  .status {
+    margin: 20px 0;
+    padding: 15px;
+    background: #f4f4f4;
+    border-radius: 8px;
+  }
+
+  .info {
+    margin-top: 30px;
+  }
+
+  button {
+    padding: 10px 20px;
+    background: #42b983;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+  }
+
+  button:hover {
+    background: #359268;
+  }
+</style>
